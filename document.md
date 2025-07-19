@@ -1,0 +1,14 @@
+Este proyecto es un [nombre del proyecto] que busca [objetivo principal].
+Construido con [tecnologías clave como Python, Node.js, React, etc.].
+
+
+git clone https://github.com/usuario/repositorio.git
+cd repositorio
+npm install
+
+
+📦src
+ ┣ 📂components  → Componentes reutilizables
+ ┣ 📂utils       → Funciones de ayuda
+ ┣ 📜main.js     → Punto de entrada de la app
+ ┗ 📜style.css   → Estilos globales
