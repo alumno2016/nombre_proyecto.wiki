@@ -37,3 +37,12 @@ def leer_archivo(nombre):
     with open(nombre, 'r') as f:
         return f.readlines()
 
+
+
+datos = leer_archivo('datos.txt')
+resultado = procesar_datos([int(x) for x in datos])
+print(resultado)
+
+```
+
+sigue la información por esta línea
