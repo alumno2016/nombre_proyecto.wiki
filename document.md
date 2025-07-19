@@ -46,3 +46,15 @@ print(resultado)
 ```
 
 sigue la información por esta línea
+
+## 🔄 Diagrama de Flujo: Procesamiento de Datos
+
+```mermaid
+flowchart TD
+    A[Inicio] --> B[Leer archivo]
+    B --> C[Procesar datos]
+    C --> D{¿Datos válidos?}
+    D -->|Sí| E[Guardar resultados]
+    D -->|No| F[Mostrar error]
+    E --> G[Fin]
+    F --> G[Fin]
