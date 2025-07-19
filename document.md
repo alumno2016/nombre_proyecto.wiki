@@ -7,6 +7,34 @@ cd repositorio
 npm install
 
 
+$$
+\int_{a}^{b} f(x)\,dx = F(b) - F(a)
+$$
+
+
+# 📘 My Math Notes
+
+## 🔢 Inline Examples
+The quadratic formula is $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$.
+
+## 📐 Block Examples
+$$
+\begin{align}
+a^2 + b^2 &= c^2 \\
+E &= mc^2
+\end{align}
+$$
+
+## 📊 Matrix Example
+$$
+\begin{bmatrix}
+1 & 2 \\
+3 & 4
+\end{bmatrix}
+$$
+
+
+
 📦src
  ┣ 📂components  → Componentes reutilizables
  ┣ 📂utils       → Funciones de ayuda
