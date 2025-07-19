@@ -65,6 +65,17 @@ flowchart TD
     F --> G[Fin]
 
 
+```mermaid
+
+graph TD
+    A[Friend's Birthday] -->|Get money| B(Go shopping)
+    B --> C{Dame mas informacion}
+    C -->|One| D["Hot <br> Desktop"]
+    C -->|Two| E[samsung]
+    C -->|Three| F[fa:fa-car Car]
+
+```
+
 ```
 
 
