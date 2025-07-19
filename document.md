@@ -134,6 +134,12 @@ $$
 | Más contenido aquí       | Y más contenido allá    |
 
 
+| 🌞 Mañana                | 🌜 Noche                   |
+|--------------------------|----------------------------|
+| El sol brilla temprano. | La luna vigila en silencio. |
+| Se escucha el canto de los pájaros. | Se escuchan grillos y calma. |
+| La gente se prepara para el día. | Todos se relajan y descansan. |
+
 
 
 
