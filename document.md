@@ -84,15 +84,8 @@ classDiagram
 
     Usuario <|-- Admin
 
+```
 
 
 
 
----
-
-### ✅ Tips para usar Mermaid en Markdown:
-- Usa triples backticks ```` ```mermaid ```` para iniciar el bloque.
-- GitHub, GitLab y otras plataformas soportan Mermaid de forma automática en muchos contextos.
-- Puedes incluir estos diagramas en **README.md**, **wiki pages**, o usar herramientas como **Obsidian** para visualizarlos localmente.
-
-¿Quieres que armemos juntos un diagrama para tu proyecto específico? 🚀 Estoy listo para ayudarte a graficar lo que necesites.
