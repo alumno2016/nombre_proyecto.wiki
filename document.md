@@ -2,14 +2,14 @@ Este proyecto es un [nombre del proyecto] que busca [objetivo principal].
 Construido con [tecnologías clave como Python, Node.js, React, etc.].
 
 
-git clone https://github.com/usuario/repositorio.git
-cd repositorio
-npm install
-
-
 $$
 \int_{a}^{b} f(x)\,dx = F(b) - F(a)
 $$
+
+
+git clone https://github.com/usuario/repositorio.git
+cd repositorio
+npm install
 
 
 📦src
@@ -126,6 +126,13 @@ $$
 3 & 4
 \end{bmatrix}
 $$
+
+
+| Columna 1             | Columna 2             |
+|-----------------------|-----------------------|
+| Contenido de la izquierda | Contenido de la derecha |
+| Más contenido aquí       | Y más contenido allá    |
+
 
 
 
