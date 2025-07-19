@@ -97,3 +97,7 @@ classDiagram
 ¿Quieres que armemos juntos un diagrama para tu proyecto específico? 🚀 Estoy listo para ayudarte a graficar lo que necesites.
 
 
+Euler's identity: $e^{i\pi} + 1 = 0$
+
+
+
