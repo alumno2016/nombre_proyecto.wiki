@@ -12,3 +12,20 @@ npm install
  ┣ 📂utils       → Funciones de ayuda
  ┣ 📜main.js     → Punto de entrada de la app
  ┗ 📜style.css   → Estilos globales
+
+
+
+# 📦 Módulo: nombre_del_script.py
+
+## 🎯 Propósito
+Este script se encarga de [explicación breve de lo que hace el archivo].
+
+---
+
+## 🧠 Lógica Principal
+
+### 💡 Función: `procesar_datos()`
+
+```python
+def procesar_datos(lista):
+    return [x * 2 for x in lista if x > 0]
