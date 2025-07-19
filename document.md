@@ -29,3 +29,11 @@ Este script se encarga de [explicación breve de lo que hace el archivo].
 ```python
 def procesar_datos(lista):
     return [x * 2 for x in lista if x > 0]
+
+
+
+
+def leer_archivo(nombre):
+    with open(nombre, 'r') as f:
+        return f.readlines()
+
